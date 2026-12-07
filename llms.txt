@@ -14,7 +14,7 @@ We design, build and host each system as a fully managed service. Custom softwar
 - [Deal Pipeline & Firm Operations Platform](https://arboreallabs.com/deal-pipeline-platform): founder intake, fundraise tracking, investor CRM and firm operations for advisory firms
 - [Precision Variance Analysis](https://arboreallabs.com/precision-variance): checks jewellery quotes line by line against master rates
 - [GrowX CRM](https://arboreallabs.com/growx): project management and pipeline for agencies
-- [Athena LMS](https://arboreallabs.com/athenalms): learning platform for coaching businesses
+- [LMS for Classes](https://arboreallabs.com/athenalms): learning platform for coaching businesses
 - [All custom software projects](https://arboreallabs.com/projects)
 
 ## Websites
