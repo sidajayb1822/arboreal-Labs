@@ -15,6 +15,16 @@
       "source": "/websites/kevin-portfolio",
       "destination": "/websites/siddhants-world",
       "permanent": true
+    },
+    {
+      "source": "/growx",
+      "destination": "/sales-pipeline-crm",
+      "permanent": true
+    },
+    {
+      "source": "/athenalms",
+      "destination": "/projects",
+      "permanent": true
     }
   ],
   "headers": [

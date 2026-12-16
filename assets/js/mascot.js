@@ -80,7 +80,7 @@
   const CUTOUT = '80 60 352 500';
 
   // ---------- Page-aware help ----------
-  const PRODUCTS = ['/inventory-management', '/sales-pipeline-crm', '/deal-pipeline-platform', '/precision-variance', '/growx', '/athenalms'];
+  const PRODUCTS = ['/inventory-management', '/sales-pipeline-crm', '/deal-pipeline-platform', '/precision-variance'];
   const touch = !finePointer;
   function tip() {
     if (path === '/') return { text: 'I can point you to the right place. What would you like to know?' };

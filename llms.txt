@@ -1,6 +1,6 @@
 # Arboreal Labs
 
-> Arboreal Labs builds custom software, AI-powered business systems and high-performance websites for growing businesses, mostly in manufacturing, service and consultancy.
+> Arboreal Labs specialises in custom CRMs and inventory management systems with AI built in, for growing businesses, mostly in manufacturing, service and consultancy. It also designs and builds websites.
 
 We design, build and host each system as a fully managed service. Custom software is typically ready in 4 to 10 weeks, and clients keep full ownership of their data. Websites are custom-designed, set up for search from launch, and can be actively managed with SEO and content updates.
 
@@ -13,8 +13,6 @@ We design, build and host each system as a fully managed service. Custom softwar
 - [B2B Sales Pipeline CRM](https://arboreallabs.com/sales-pipeline-crm): leads, deal milestones, tasks, meeting minutes and target dashboards
 - [Deal Pipeline & Firm Operations Platform](https://arboreallabs.com/deal-pipeline-platform): founder intake, fundraise tracking, investor CRM and firm operations for advisory firms
 - [Precision Variance Analysis](https://arboreallabs.com/precision-variance): checks jewellery quotes line by line against master rates
-- [GrowX CRM](https://arboreallabs.com/growx): project management and pipeline for agencies
-- [LMS for Classes](https://arboreallabs.com/athenalms): learning platform for coaching businesses
 - [All custom software projects](https://arboreallabs.com/projects)
 
 ## Websites
