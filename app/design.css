@@ -369,7 +369,7 @@ main article p.result-line.result-line, main div p.result-line.result-line { mar
 .bv-calc-field:focus-within { border-color: var(--mars-red); outline: 2px solid var(--mars-red); outline-offset: 1px; }
 .bv-calc-field input { flex: 1; min-width: 0; padding: .75rem 0; border: 0; outline: 0; background: none; color: inherit; font: 600 1.15rem var(--font-body); }
 .bv-calc-field small, .bv-calc-out small { color: var(--bv-muted); font-size: .85rem; font-weight: 400; }
-.bv-calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1.2rem; padding: 1.1rem 1.2rem; border-radius: 14px; border: 1px solid rgba(255, 59, 59, .4); background: rgba(255, 59, 59, .08); }
+.bv-calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 1rem; margin-top: 1.2rem; padding: 1.1rem 1.2rem; border-radius: 14px; border: 1px solid rgba(255, 59, 59, .4); background: rgba(255, 59, 59, .08); }
 .blog-body .bv-calc-out p { margin: 0; font-size: .92rem; }
 .bv-calc-out p > span { display: block; }
 .bv-calc-out b { font: 700 2rem/1.2 var(--font-display); color: var(--lunar-white); }

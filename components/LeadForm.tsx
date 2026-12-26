@@ -40,6 +40,14 @@ export function LeadForm({ service = '', submitLabel = 'Book my free audit' }: {
     if (preset && !service) setNeed(preset);
   }, [service]);
 
+  // On phones the floating WhatsApp button and Sprout would cover the fields, so they step aside while the form is behind them (app/phone.css).
+  useEffect(() => {
+    const root = document.documentElement;
+    const seen = new IntersectionObserver(([e]) => root.classList.toggle('form-near', e.isIntersecting), { rootMargin: '-65% 0px 0px 0px' });
+    if (form.current) seen.observe(form.current);
+    return () => { seen.disconnect(); root.classList.remove('form-near'); };
+  }, []);
+
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (status === 'sending' || status === 'sent') return;

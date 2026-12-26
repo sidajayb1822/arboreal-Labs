@@ -139,7 +139,7 @@ nav {
 :root[data-theme="light"] .dynamic-white { text-shadow: none !important; }
 .hero .tagline { font-size: 1.25rem; color: var(--mars-red); font-family: var(--font-display); margin-bottom: 2rem; letter-spacing: 0.05em; }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-top: 3rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 2rem; margin-top: 3rem; }
 .glass-card {
   background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.05); border-top: 1px solid rgba(255, 255, 255, 0.15);
@@ -760,7 +760,7 @@ html.lenis body {
 }
 .ims-section-head h2, .ims-modules h2 { line-height: 1.1; }
 .ims-modules .ff-pillar-label { display: block; margin-top: 2.5rem; }
-.ims-modules .grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-top: .9rem; }
+.ims-modules .grid { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1.25rem; margin-top: .9rem; }
 
 /* ============ Scroll-drawn process roadmap ============ */
 .roadmap { padding: 5rem 0 3rem; }
@@ -978,7 +978,7 @@ html.lenis body {
 .pf-journey .ff-pillar-label { margin-bottom: .2rem; }
 .pf-journey h3 { font-size: 1.35rem; margin-bottom: .5rem; }
 .pf-journey p { margin: 0; }
-.pf-manage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+.pf-manage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 1.25rem; }
 .pf-manage-grid .glass-card { padding: 1.5rem; }
 .pf-manage-grid i { font-size: 1.6rem; color: var(--mars-red); margin-bottom: .8rem; display: block; }
 .pf-manage-grid h3 { font-size: 1.1rem; margin-bottom: .4rem; }

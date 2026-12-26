@@ -6,6 +6,7 @@
 @import './design.css' layer(design);
 @import './home.css' layer(design);
 @import './daylight.css' layer(design);
+@import './phone.css' layer(design);
 @import 'tailwindcss/utilities' layer(utilities);
 
 /* The brand stylesheet has its own .container; keep Tailwind's from overriding it */
