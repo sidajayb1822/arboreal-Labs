@@ -13,6 +13,7 @@ We design, build and host each system as a fully managed service. Custom softwar
 - [B2B Sales Pipeline CRM](https://arboreallabs.com/sales-pipeline-crm): leads, deal milestones, tasks, meeting minutes and target dashboards
 - [Deal Pipeline & Firm Operations Platform](https://arboreallabs.com/deal-pipeline-platform): founder intake, fundraise tracking, investor CRM and firm operations for advisory firms
 - [Precision Variance Analysis](https://arboreallabs.com/precision-variance): checks jewellery quotes line by line against master rates
+- Custom LMS (a secondary offering): own-brand learning platforms for schools and coaching classes, with lessons, schedules, student progress and fees
 - [All custom software projects](https://arboreallabs.com/projects)
 
 ## Websites
