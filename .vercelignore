@@ -1,7 +1,0 @@
-# Repo files that are not part of the website
-README.md
-.gitignore
-.env.example
-
-# Local build tools and internal tools (never served on the site)
-tools/

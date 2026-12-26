@@ -1,0 +1,27 @@
+{
+  "about": "Topics for the blog writer, in order: questions from people close to buying come first. Take the first one without a matching article in content/posts or content/blog. Reorder, add or delete lines freely.",
+  "topics": [
+    {"slug": "reorder-point-formula", "keyword": "reorder point", "question": "How do I know when to reorder stock?", "category": "custom-software", "service": "/inventory-management"},
+    {"slug": "questions-to-ask-a-software-company", "keyword": "questions to ask a software company", "question": "What should I ask before hiring a software company?", "category": "custom-software", "service": "/custom-solutions"},
+    {"slug": "how-to-move-from-excel-to-software", "keyword": "move from Excel to software", "question": "How do I move from Excel to a system without stopping work?", "category": "custom-software", "service": "/custom-solutions"},
+    {"slug": "jewellery-stock-tracking", "keyword": "jewellery stock management", "question": "How should a jewellery business track metal, stones and finished pieces?", "category": "custom-software", "service": "/inventory-software-jewellery"},
+    {"slug": "website-not-getting-enquiries", "keyword": "website not getting enquiries", "question": "Why does my website get visitors but no enquiries?", "category": "websites", "service": "/website-solutions"},
+    {"slug": "whatsapp-orders-into-one-system", "keyword": "manage WhatsApp orders", "question": "How do I manage orders that arrive on WhatsApp?", "category": "custom-software", "service": "/custom-solutions"},
+    {"slug": "tally-with-custom-inventory-software", "keyword": "inventory in Tally", "question": "When is Tally enough for stock, and when do I need something beside it?", "category": "custom-software", "service": "/inventory-management"},
+    {"slug": "how-to-stop-overselling-stock", "keyword": "stop overselling stock", "question": "How do I stop two people selling the same stock?", "category": "custom-software", "service": "/inventory-software-distribution"},
+    {"slug": "landing-page-vs-website", "keyword": "landing page vs website", "question": "Do I need a landing page or a full website?", "category": "websites", "service": "/website-solutions"},
+    {"slug": "how-to-check-jewellery-quotations", "keyword": "jewellery quotation check", "question": "How do I catch mistakes in a jewellery quotation?", "category": "custom-software", "service": "/precision-variance"},
+    {"slug": "bill-of-materials-explained", "keyword": "bill of materials", "question": "What is a bill of materials and how do I make one?", "category": "custom-software", "service": "/inventory-software-manufacturing"},
+    {"slug": "sales-follow-up-system", "keyword": "sales follow up system", "question": "How do I make sure no lead is forgotten?", "category": "custom-software", "service": "/sales-pipeline-crm"},
+    {"slug": "google-business-profile-guide", "keyword": "Google Business Profile", "question": "How do I set up a Google Business Profile that brings calls?", "category": "websites", "service": "/website-solutions"},
+    {"slug": "karigar-stock-tracking", "keyword": "karigar stock tracking", "question": "How do I track gold and stones given to each karigar?", "category": "custom-software", "service": "/inventory-software-jewellery"},
+    {"slug": "production-planning-for-small-factories", "keyword": "production planning", "question": "How does a small factory plan production without shortages?", "category": "custom-software", "service": "/inventory-software-manufacturing"},
+    {"slug": "deal-tracking-for-advisory-firms", "keyword": "deal tracking", "question": "How should an advisory firm track deals, investors and payouts?", "category": "custom-software", "service": "/deal-pipeline-platform"},
+    {"slug": "dead-stock-how-to-find-and-clear-it", "keyword": "dead stock", "question": "How do I find dead stock and turn it back into cash?", "category": "custom-software", "service": "/inventory-management"},
+    {"slug": "website-maintenance-what-is-included", "keyword": "website maintenance", "question": "What does website maintenance actually include?", "category": "websites", "service": "/website-solutions"},
+    {"slug": "cycle-counting-guide", "keyword": "cycle counting", "question": "How do I count stock without closing for a day?", "category": "custom-software", "service": "/inventory-management"},
+    {"slug": "local-seo-mumbai-business", "keyword": "local SEO Mumbai", "question": "How does a local business show up on Google in Mumbai?", "category": "websites", "service": "/website-solutions"},
+    {"slug": "what-is-a-sales-pipeline", "keyword": "sales pipeline stages", "question": "What is a sales pipeline and which stages should a B2B team use?", "category": "custom-software", "service": "/sales-pipeline-crm"},
+    {"slug": "website-speed-for-business", "keyword": "website speed", "question": "Why is my website slow and what does it cost me?", "category": "websites", "service": "/website-solutions"}
+  ]
+}

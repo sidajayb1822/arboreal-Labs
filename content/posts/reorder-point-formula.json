@@ -1,0 +1,94 @@
+{
+  "title": "Reorder Point Formula: How to Know Exactly When to Order Stock",
+  "seoTitle": "Reorder Point Formula, With a Free Calculator",
+  "description": "The reorder point formula in plain language, a free calculator to use on your own items, and the mistakes that make the number wrong.",
+  "date": "2026-12-25",
+  "keyword": "reorder point",
+  "service": "/inventory-management",
+  "category": "custom-software",
+  "cover": { "headline": "Order before *zero*", "scene": "chart" },
+  "answer": "Your reorder point is the stock level that tells you to order again. Multiply your average daily use by the supplier's lead time in days, then add safety stock. If you use 12 units a day, delivery takes 7 days and you keep 60 spare, you order when stock falls to 144.",
+  "blocks": [
+    { "p": "Running out of stock is often not about ordering too little. It is about ordering too late. Someone notices the empty shelf, calls the supplier, and then a customer waits a week for something you sell every day." },
+    { "p": "A reorder point fixes this. It is one number per item, and when stock touches that number, you order. No meetings, no guessing, no walking to the godown to check." },
+    { "h2": "What is the reorder point formula?" },
+    { "p": "<strong>Reorder point = (average daily use × lead time in days) + safety stock.</strong> The first part covers what you will sell or use while you wait for the delivery. The second part covers surprises." },
+    { "list": [
+      "<strong>Average daily use</strong> is how many units leave your shelf on a normal day. Take the last three months and divide by the number of working days.",
+      "<strong>Lead time</strong> is the days from placing the order to having usable stock on the shelf. Include checking and unpacking, not only transport.",
+      "<strong>Safety stock</strong> is the spare quantity for a busy week or a late truck."
+    ] },
+    { "p": "Count both in the same kind of days. If daily use is per working day, count the lead time in working days too. Mixing the two is a common reason the number comes out wrong." },
+    { "h2": "Work out your own reorder point" },
+    { "p": "Pick one item you run out of often and put in its numbers. The starting values are only an example." },
+    { "calculator": {
+      "title": "When should you reorder this item?",
+      "inputs": [
+        { "id": "average", "label": "Average use per day", "value": 12, "unit": "units" },
+        { "id": "busiest", "label": "Use on your busiest day", "value": 16, "unit": "units" },
+        { "id": "lead", "label": "Usual lead time", "value": 7, "unit": "days" },
+        { "id": "slowest", "label": "Slowest delivery so far", "value": 9, "unit": "days" }
+      ],
+      "outputs": [
+        { "label": "Safety stock to keep", "formula": "busiest*slowest-average*lead", "unit": "units" },
+        { "label": "Reorder when stock falls to", "formula": "average*lead+(busiest*slowest-average*lead)", "unit": "units" }
+      ],
+      "note": "This uses the cautious method: enough stock for your busiest days during your slowest delivery. It suits items you cannot afford to run out of. For the rest, you can keep less."
+    } },
+    { "h2": "How much safety stock do you need?" },
+    { "p": "The simplest method uses your worst case. Multiply your busiest day by your slowest delivery, then subtract your average day multiplied by your usual delivery." },
+    { "steps": [
+      "<strong>Worst case:</strong> 16 units a day × 9 days = 144 units.",
+      "<strong>Normal case:</strong> 12 units a day × 7 days = 84 units.",
+      "<strong>Safety stock:</strong> 144 − 84 = 60 units.",
+      "<strong>Reorder point:</strong> 84 + 60 = 144 units."
+    ] },
+    { "p": "This method is careful, so it can hold more stock than you need. That is right for an item that stops your production line. It is wasteful for a box of labels you can buy down the road. Use it for your important items, and choose a smaller buffer for the rest." },
+    { "tip": "Start with five items, not five hundred. Choose the ones customers ask for most, set a reorder point for each, and write it on the shelf. You will see the difference within one delivery cycle." },
+    { "h2": "Why does the number stop working?" },
+    { "p": "The formula is simple. Keeping its inputs true is the hard part. These are the four things to check when you still run out." },
+    { "list": [
+      "<strong>Demand changed.</strong> A number set before the festive season is wrong during it. Review your main items every month.",
+      "<strong>The supplier got slower.</strong> Write down the real delivery date each time, not the promised one.",
+      "<strong>Stock was already promised.</strong> If 50 of your 150 units belong to a confirmed order, you have 100 to sell. Compare the reorder point with <em>free</em> stock, not total stock.",
+      "<strong>The count was wrong.</strong> A reorder point cannot help if the record says 200 and the shelf holds 90. Small weekly counts fix this, as we explain in <a href=\"/blog/how-to-manage-inventory\">how to manage inventory in a growing business</a>."
+    ] },
+    { "cta": true },
+    { "h2": "Should you use a spreadsheet or a system?" },
+    { "p": "A spreadsheet is fine for a few dozen items in one place, as long as one person keeps it up to date. Put the reorder point in its own column and colour the row red when stock drops below it." },
+    { "p": "It starts to fail when several people sell from the same stock. The sheet is updated in the evening, but the stock was gone by noon." },
+    { "flow": {
+      "label": "One low item, two ways", "title": "Someone has to notice, or the system tells you",
+      "before": "With a spreadsheet", "after": "With one live system", "start": "Item sold", "hub": "Stock updated",
+      "manual": ["Update the sheet", "Check the level", "Tell the buyer"], "wrong": "Order sent <em>late</em>",
+      "system": ["Free stock", "Low stock alert", "Buyer sees it", "Order history"],
+      "caption": "The formula is the same in both. What changes is whether anyone has to remember to look."
+    } },
+    { "p": "A live system updates the count after every sale and warns you when an item runs low. That is how we designed our <a href=\"/inventory-management\">inventory management system</a>, and why stock promised to one order is never counted as free for the next. If you buy and sell from more than one location, see how it works for <a href=\"/inventory-software-distribution\">traders and distributors</a>." },
+    { "h2": "Are you ordering in time?" },
+    { "quiz": {
+      "title": "Tick what is true for your business",
+      "items": [
+        "We find out an item is finished when a customer asks for it",
+        "Our reorder levels have not changed in over a year",
+        "We do not record how long deliveries really take",
+        "We often pay extra for urgent delivery",
+        "Two people have sold the same last piece",
+        "Only one person knows when to order what"
+      ],
+      "results": [
+        { "min": 0, "title": "You are in good shape.", "text": "Review your most important items once a month to keep it that way." },
+        { "min": 2, "title": "You are ordering a little late.", "text": "Set reorder points for your top ten items this week and record real delivery times." },
+        { "min": 4, "title": "Your stock depends on memory.", "text": "That gets harder with every new item and every new person. <a href=\"/free-workflow-audit?from=blog-quiz-reorder-point-formula\">Show us how you order today</a> and we will show you what one live view would change." }
+      ]
+    } },
+    { "h2": "The bottom line" },
+    { "p": "Know how fast an item moves, know how long the delivery really takes, and keep a sensible spare quantity. Those three facts give you one clear number per item. Start with the five items that hurt most when they run out, and check the numbers again next month." }
+  ],
+  "faqs": [
+    { "q": "What is the difference between reorder point and reorder quantity?", "a": "The reorder point tells you when to order. The reorder quantity tells you how much to order. You need both: one is a trigger, the other is the size of the purchase." },
+    { "q": "What if my supplier's lead time keeps changing?", "a": "Use the usual lead time in the main formula and let safety stock cover the slow deliveries. If the delays are frequent, treat the slower time as your normal lead time until the supplier improves." },
+    { "q": "Can the reorder point be zero?", "a": "Yes, for items you only buy after a customer orders them. If you never keep the item in stock, you do not need a trigger. You need a clear delivery promise for the customer." },
+    { "q": "How often should I update reorder points?", "a": "Check your most important items every month and the rest every three months. Also review them before a season you know will be busy, and whenever you change suppliers." }
+  ]
+}

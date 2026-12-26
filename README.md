@@ -1,27 +1,44 @@
 # Arboreal Labs website
 
-The site at [arboreallabs.com](https://arboreallabs.com). Plain HTML, CSS and JavaScript, deployed by Vercel from the `master` branch. Every page is a file, and its address is its path without `.html` (`custom-solutions.html` is `/custom-solutions`).
+Next.js (App Router), Tailwind CSS and React. Every page is static; the only server code is `/api/lead`.
 
-## What is in this folder
+## Run it
 
-| Path | What it is | Live? |
-|---|---|---|
-| `*.html` (top level) | Main pages: home, services, case studies, contact, legal, 404 | Yes |
-| `websites/` | Website portfolio: `/websites` and one page per site | Yes |
-| `blog/` | Blog listing and articles | Yes |
-| `proposals/smaya/` | SMAYA proposal, shared as `/smaya` (hidden from search) | Yes |
-| `assets/` | Shared CSS, JavaScript, images, video and vendor libraries | Yes |
-| `sitemap.xml`, `robots.txt`, `llms.txt` | Search engine and AI tool files | Yes |
-| `vercel.json` | Clean URLs, redirects, the `/smaya` short link and no-index headers | Config |
-| `tools/` | Generators for the blog, portfolio and SEO, plus the blog-post command's helpers | No, local only |
-| `_private/` | Brand masters, Search Console exports, recordings, drafts, notes, reference libraries | No, local only |
+```bash
+npm install
+npm run dev              # http://localhost:3000
+npm run build && npm start
+npm run check            # with the site running: checks URLs, titles, schema, links and images
+npm run placeholders     # refreshes PLACEHOLDERS.md
+npm run icons            # run after using a new Phosphor icon
+```
 
-## Rules that keep the site safe
+Settings are listed in `.env.example`.
 
-- Never rename or move a live page or image: its address would break. Add a redirect in `vercel.json` if one must move.
-- Blog, portfolio and SEO pages are generated. Edit the sources in `tools/` and rebuild, not the HTML:
-  - `python tools/blog/build.py` (blog, then SEO)
-  - `python tools/portfolio/build.py` (portfolio)
-  - `python tools/seo/apply_seo.py` (titles, structured data, sitemap, llms.txt)
-- Preview locally with `python tools/blog/serve.py`, then open `http://localhost:8000`.
-- Anything private goes in `_private/`, which is never committed.
+## Where things are
+
+| Path | What it holds |
+|---|---|
+| `content/` | Page and blog copy as HTML, carried over from the original site. `<!-- slot:name -->` marks where a component goes |
+| `app/(site)/` | Pages with the full header and footer |
+| `app/(landing)/` | The two ad landing pages (logo only) |
+| `components/` | Header, footer, form, proof strip, FAQs and other shared blocks |
+| `lib/site.ts` | Phone, email, address |
+| `lib/seo.ts` | Title and description of every page. Adding a page here also adds it to the sitemap |
+| `lib/faqs.ts` | FAQs for the product pages (the schema is built from the same text) |
+| `app/brand.css`, `public/assets/js/` | The original site's styles and animations |
+
+## How a lead travels
+
+1. The form checks the fields, then sends them to `/api/lead`.
+2. The server copies the lead to the Batcave CRM when `BATCAVE_LEAD_SECRET` is set, and emails it if `RESEND_API_KEY` and `LEAD_FROM_EMAIL` are set.
+3. If the server did not send the email, the browser sends it through FormSubmit, as the old site did.
+4. If nothing accepted the lead, the visitor sees an error with WhatsApp and email links. Failures are written to the Vercel logs.
+
+On `localhost` no email is sent.
+
+## Add a blog post
+
+Add one JSON file to `content/posts/`. Everything else (page, cover, card, sitemap, RSS) is made from it. The format, the writing rules and the topic list are in `content/posts/README.md`. `npm run check:posts` tests it, and `npm run build` refuses to build if an article breaks a rule.
+
+The eight original articles are HTML files in `content/blog/`.
