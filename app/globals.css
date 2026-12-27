@@ -144,10 +144,9 @@
   .thumbs span { display: block; margin-top: .6rem; font-size: .95rem; }
 
   /* Embeds reserve their space, so nothing shifts when they load */
-  .map-box, .video-box { position: relative; border: 1px solid var(--glass-border); border-radius: 12px; overflow: hidden; background: var(--glass-bg); display: grid; place-items: center; }
-  .map-box { height: 380px; }
+  .video-box { position: relative; border: 1px solid var(--glass-border); border-radius: 12px; overflow: hidden; background: var(--glass-bg); display: grid; place-items: center; }
   .video-box { aspect-ratio: 16 / 9; max-width: 960px; }
-  .map-box iframe, .video-box iframe, .video-box button, .video-box img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video-box iframe, .video-box button, .video-box img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .video-box button { background: none; cursor: pointer; padding: 0; }
   .video-box img { object-fit: cover; }
   .video-play { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%; background: var(--btn-red); color: #fff; font-size: 1.9rem; }

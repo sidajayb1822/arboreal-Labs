@@ -20,10 +20,6 @@ export default function Page() {
         </div>
         <LeadForm submitLabel="Send my request" />
       </div>
-      <section>
-        <h2 className="display-font related-title">Find us in Kandivali, Mumbai</h2>
-        <div className="map-box"><iframe src={`https://www.google.com/maps?q=${encodeURIComponent('Challengers, Thakur Village, Kandivali East, Mumbai')}&output=embed`} title="Map of Arboreal Labs in Thakur Village, Kandivali, Mumbai" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
-      </section>
     </main>
   );
 }

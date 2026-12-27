@@ -25,7 +25,6 @@ export function Header() {
           </div>
         </div>
         <a href="/blog">Blog</a>
-        <a href="/contact">Contact</a>
         <a href={`${AUDIT}?from=nav`} className="btn-primary magnetic">Book a free audit</a>
       </div>
     </nav>
