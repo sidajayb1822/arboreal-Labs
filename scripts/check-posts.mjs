@@ -14,7 +14,7 @@ const keywords = new Map();
 const stem = (s) => s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w && !['a', 'an', 'the', 'to', 'for', 'of', 'in', 'and', 'how', 'your', 'is', 'what'].includes(w)).map((w) => w.replace(/(ies|es|s)$/, ''));
 const has = (text, key) => { const t = new Set(stem(plain(text ?? ''))); return stem(key).every((w) => t.has(w)); };
 const titles = new Set(rows.map((m) => m[2] ?? m[3])), descriptions = new Set(rows.map((m) => m[4] ?? m[5]));
-const SCENES = ['shelf', 'messages', 'sheet', 'browser', 'board', 'chart'];
+const SCENES = ['shelf', 'messages', 'sheet', 'browser', 'board', 'chart', 'console'];
 const BLOCKS = ['p', 'h2', 'list', 'steps', 'tip', 'cta', 'flow', 'compare', 'calculator', 'quiz'];
 const FILLER = /fast-paced|\bunlock|seamless|game.?chang|\bdelve|\bleverag|cutting-edge|in today's (world|digital)|look no further|revolutioni[sz]/i;
 const CLAIMS = /\b(one|some|many|most|several) of our (clients|customers)|our (client|customer)s? (saw|saved|cut|grew|increased|reduced|doubled|told|said)|we (helped|worked with) (a|an|one)\b|(studies|research|surveys?) (show|shows|say|says|prove|suggest)/i;

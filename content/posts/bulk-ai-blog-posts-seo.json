@@ -1,0 +1,117 @@
+{
+  "title": "Are Bulk AI Blog Posts Quietly Killing Your Website's SEO?",
+  "seoTitle": "Are Bulk AI Blog Posts Hurting Your SEO?",
+  "description": "Mass-produced AI blog posts and keyword stuffing break Google's spam rules. How to spot the damage in Search Console, and how to fix your SEO.",
+  "date": "2026-12-28",
+  "keyword": "AI blog posts SEO",
+  "service": "/website-solutions",
+  "category": "websites",
+  "cover": { "headline": "Is AI content *hurting*?", "scene": "console" },
+  "answer": "AI blog posts hurt your SEO when they are published in bulk to chase rankings instead of helping readers. Google calls this scaled content abuse, and keyword stuffing is a separate spam violation. Pages can sink or drop out of search. AI itself is allowed: one useful, checked article beats thirty thin ones.",
+  "blocks": [
+    { "p": "Many business owners pay for a monthly SEO package that promises fresh content. Thirty blog posts a month, each one packed with the words you want to rank for. It sounds like hard work being done for you." },
+    { "p": "But the posts never bring calls. After a few months, traffic falls instead of rising. The owner usually has no idea why, and often the agency does not either." },
+    { "p": "This guide explains what Google's own rules say, how to check if your site has been hit, and how to recover. It is written for owners, not SEO experts." },
+
+    { "h2": "Does Google penalise AI blog posts for SEO?" },
+    { "p": "No, not because they are written by AI. Google's <a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\">guidance on AI content</a> says AI can help when researching a topic and when adding structure to original content." },
+    { "p": "The problem is the purpose. Google's <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\">spam policies</a> name <strong>scaled content abuse</strong>: many pages made mainly to manipulate rankings, not to help people. Its first example is using AI tools to generate many pages without adding value for users." },
+    { "p": "The rule does not care who typed the words. Google said in <a href=\"https://blog.google/products-and-platforms/products/search/google-search-update-march-2024/\">its March 2024 announcement</a> that it applies whether automation, humans or both are involved. A cheap writer copying the top results breaks it too." },
+    { "p": "That update was big. Google <a href=\"https://blog.google/products-and-platforms/products/search/google-search-update-march-2024/\">reported later</a> that people saw 45% less low-quality, unoriginal content in results once it finished rolling out." },
+
+    { "h2": "What does keyword stuffing look like today?" },
+    { "p": "Keyword stuffing is an older trick that bulk content often brings back. Google's spam policies describe it as filling a page with keywords or numbers to manipulate rankings. Their examples are easy to recognise:" },
+    { "list": [
+      "<strong>Blocks of city names.</strong> \"Web design in Andheri, Bandra, Thane, Navi Mumbai, Pune\" at the bottom of every page.",
+      "<strong>Repeated phrases.</strong> \"Best CRM software\" in every second sentence, until it sounds odd out loud.",
+      "<strong>Lists with no help in them.</strong> Phone numbers or product codes with nothing useful around them."
+    ] },
+    { "p": "A common version is one page per suburb, where only the place name changes. Google's <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\">SEO Starter Guide</a> is direct about this. It says repeating the same words over and over, even in variations, is tiring for users, and that Google does not use the keywords meta tag at all." },
+
+    { "h2": "Why do agencies still sell this?" },
+    { "p": "Most agencies selling bulk content are not trying to harm you. The package is easy to sell, easy to measure and cheap to make. A report that says \"30 posts published\" looks like progress." },
+    { "p": "Some of the advice is simply out of date. Older SEO playbooks chased a keyword density target and a minimum word count. Google's guide on <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\">helpful, people-first content</a> asks site owners if they write to a word count because they heard Google prefers one. Its answer is: no, we don't." },
+    { "p": "The same guide lists other warning signs. Producing lots of content on many topics in the hope some of it works. Using extensive automation. Mainly summarising what others say without adding much. Bulk AI packages tend to do all three." },
+    { "compare": {
+      "label": "Two ways to run a blog",
+      "title": "Thirty bulk posts, or a few that help",
+      "a": "Bulk AI posts",
+      "b": "Fewer, useful posts",
+      "rows": [
+        ["Volume of posts", 5, 2],
+        ["Answers a real customer question", 1, 5],
+        ["Facts checked by a person", 1, 5],
+        ["Safe under Google's spam rules", 1, 5],
+        ["Quoted by AI search tools", 1, 4],
+        ["Brings in enquiries", 1, 4]
+      ],
+      "caption": "Scores are our judgement. Bulk wins on volume and nothing else."
+    } },
+
+    { "h2": "How do you spot the damage in Search Console?" },
+    { "p": "Search Console is Google's free tool for site owners. If someone set up your website, ask them to add you as an owner, not just a user. Then check these four places." },
+    { "steps": [
+      "<strong>Manual actions.</strong> Open the Manual actions report under Security and manual actions. Google's <a href=\"https://support.google.com/webmasters/answer/9044175\">help page</a> lists actions such as thin content with little or no added value, hidden text or keyword stuffing, and major spam problems, which include scaled content abuse. It warns that some or all of the site may then stop showing in results.",
+      "<strong>Pages.</strong> Open the Page indexing report. If many blog posts show <em>Crawled, currently not indexed</em>, Google has read them but left them out of search. One or two is normal. Hundreds is a warning.",
+      "<strong>Performance.</strong> Look at clicks and impressions over 16 months. A sharp fall that starts near a spam or core update date is a warning.",
+      "<strong>Update dates.</strong> Compare that fall with the <a href=\"https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history\">Search Status Dashboard</a>. It lists the ranking updates Google announces, including spam updates in March, June, August, September and December 2026."
+    ] },
+    { "p": "No manual action does not mean you are safe. Many drops come from Google's automatic systems, and Google sends no message about those. The <a href=\"https://developers.google.com/search/docs/appearance/ranking-systems-guide\">ranking systems guide</a> says the old helpful content system became part of the core ranking systems in March 2024. Google also uses site-wide signals, so a large number of weak pages can affect how your whole site is judged." },
+    { "cta": true },
+
+    { "h2": "Is your blog putting your site at risk?" },
+    { "quiz": {
+      "title": "Tick what is true for your website",
+      "items": [
+        "We publish more posts than anyone in our business has time to read",
+        "Nobody in our business reads the posts before they go live",
+        "Many posts cover topics our customers never ask about",
+        "We have pages that differ only by city or area name",
+        "Our agency reports on posts published, not enquiries",
+        "Traffic or impressions fell after a Google update"
+      ],
+      "results": [
+        { "min": 0, "title": "You look safe.", "text": "If your posts are few, checked and bringing enquiries, you do not need outside help. Keep a person checking every post." },
+        { "min": 2, "title": "Worth a closer look.", "text": "Open Search Console this week and check the four places above." },
+        { "min": 4, "title": "Your content may be working against you.", "text": "Stop new bulk posts before fixing old ones. <a href=\"/free-website-teardown?from=blog-quiz-bulk-ai-blog-posts-seo\">Get a free website teardown</a> and we will show you what to keep." }
+      ]
+    } },
+
+    { "h2": "How do you recover your SEO?" },
+    { "p": "Recovery is slow, but the steps are simple. Do them in this order." },
+    { "steps": [
+      "<strong>Stop the feed.</strong> Pause any plan that publishes posts nobody reviews. More of the same makes it worse.",
+      "<strong>List every post.</strong> Note its clicks from Search Console and whether it answers a question your customers really ask.",
+      "<strong>Keep and improve the best.</strong> Add real examples from your business, check every fact and cut the padding.",
+      "<strong>Merge the near-copies.</strong> Five thin posts on one question become one good one. Redirect each old address to the new page on the same topic, not to your home page.",
+      "<strong>Remove the rest.</strong> Delete posts that help nobody and get no clicks or links. Keep anything that answers a real customer question, even if its traffic is low.",
+      "<strong>Ask for review if needed.</strong> If you had a manual action, fix every listed issue on every page, then select Request Review in the report."
+    ] },
+    { "tip": "Read one of your blog posts out loud. If you would not say it to a customer standing in your shop, Google probably does not want to show it either." },
+
+    { "h2": "How should a business use AI for blogging?" },
+    { "p": "Use AI as an assistant, not as a printing press. Let it help with research, outlines and first drafts. Then a person who knows your business adds what only you know: the questions customers ask, the mistakes you see, the local details." },
+    { "p": "Google's AI guidance says it is critical to fact-check and review all AI content for accuracy before publishing. Its helpful content guide also encourages accurate bylines where readers expect them. A real name behind a checked article builds trust." },
+    { "p": "Write less, and make each piece useful. One article that answers a question well can be quoted by Google and by AI tools. We explain what makes that happen in <a href=\"/blog/get-your-business-recommended-by-chatgpt\">how to get your business recommended by ChatGPT</a>." },
+
+    { "h2": "The bottom line" },
+    { "p": "Google does not punish AI. It punishes content made to game rankings, at any scale, by anyone. Bulk posts and stuffed keywords are the fastest way to get there." },
+    { "p": "Your blog should do the same job as the rest of your site: answer real questions and turn readers into enquiries. If it does not, a smaller, honest blog is better for your SEO. See how we approach this in our <a href=\"/website-solutions\">website design and SEO service</a>, and what else a site needs in <a href=\"/blog/website-that-brings-in-leads\">what makes a business website bring in leads</a>." }
+  ],
+  "faqs": [
+    { "q": "Should I tell readers an article was written with AI?", "a": "Google suggests adding information on how content was created when readers might wonder. You do not need a label on every page. What matters is that a real person checked it and stands behind it." },
+    { "q": "Will deleting old blog posts hurt my rankings?", "a": "Google's guidance asks for pages that help people, not for more pages. Removing posts that help nobody is part of cleaning up. Keep or redirect any post that gets clicks or links from other sites." },
+    { "q": "How long does recovery take?", "a": "Google does not give a timeline. Automatic drops often improve only after Google has seen the changes over several months, sometimes around the next core update. A manual action can be lifted after a successful review." },
+    { "q": "Can I still use AI to write product descriptions?", "a": "Yes, if each one adds real details a buyer needs, like sizes, materials and uses, and a person checks it. Hundreds of near-identical descriptions with only the name changed are the problem." }
+  ],
+  "sources": [
+    { "title": "Google Search Central: Spam policies for Google web search", "url": "https://developers.google.com/search/docs/essentials/spam-policies" },
+    { "title": "Google Search Central: Guidance on using generative AI content", "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" },
+    { "title": "Google: New ways we're tackling spammy, low-quality content on Search (March 2024)", "url": "https://blog.google/products-and-platforms/products/search/google-search-update-march-2024/" },
+    { "title": "Google Search Central: SEO Starter Guide", "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
+    { "title": "Google Search Central: Creating helpful, reliable, people-first content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
+    { "title": "Search Console Help: Manual actions report", "url": "https://support.google.com/webmasters/answer/9044175" },
+    { "title": "Google Search Status Dashboard: Ranking update history", "url": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" },
+    { "title": "Google Search Central: A guide to Google Search ranking systems", "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide" }
+  ]
+}

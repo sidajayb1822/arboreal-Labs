@@ -61,7 +61,7 @@ Simple words. Short sentences, 20 words or fewer on average. Speak to "you". No 
 | `keyword` | The one search this article answers. Unique |
 | `service` | The service page it supports, such as `/inventory-management` |
 | `category` | `custom-software` or `websites` |
-| `cover` | `headline`: 2 to 5 words, up to 24 characters, with the key word in `*stars*`. `scene`: `shelf`, `messages`, `sheet`, `browser`, `board` or `chart` |
+| `cover` | `headline`: 2 to 5 words, up to 24 characters, with the key word in `*stars*`. `scene`: `shelf`, `messages`, `sheet`, `browser`, `board`, `chart` or `console` (a traffic graph that drops) |
 | `answer` | 35 to 70 words |
 | `blocks` | The article, 800 to 1,800 words |
 | `faqs` | 3 to 6 questions not already answered in the article |

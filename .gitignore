@@ -5,3 +5,14 @@ node_modules
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
+
+# Local only: never commit or deploy
+.env
+_private/
+tools/
+proposals/
+.claude/
+marketingskills/
+skills/
+# leftovers from the old static site (product briefs kept locally)
+/assets/
