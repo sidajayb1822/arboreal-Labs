@@ -1,0 +1,104 @@
+{
+  "title": "12 Questions to Ask a Software Company Before You Hire Them",
+  "seoTitle": "12 Questions to Ask a Software Company Before Hiring",
+  "description": "Questions to ask a software company before you pay: code ownership, scope, data and support, with good answers, warning signs and a quick check.",
+  "date": "2026-12-28",
+  "keyword": "questions to ask a software company",
+  "service": "/custom-solutions",
+  "category": "custom-software",
+  "cover": { "headline": "Ask *before* you sign", "scene": "board" },
+  "answer": "The most important questions to ask a software company are these. Who owns the code? What exactly is included? When will we see working software? How are changes charged? Where is our data kept? Who fixes problems after launch? Get every answer in writing before you pay an advance. A good company will not mind.",
+  "blocks": [
+    { "p": "Most software proposals look good. They list modules, show clean screens and promise support. The trouble usually appears later, when you ask for something you thought was included." },
+    { "p": "You do not need to be technical to avoid this. You need a short list of plain questions, and the patience to get written answers. Use the same list for every company you meet, so you can compare them fairly." },
+    { "h2": "What should you prepare before you meet anyone?" },
+    { "p": "Write one page about the problem, not the software you imagine. Say what goes wrong today, how often, and who is affected." },
+    { "p": "For example, say you run a trading firm in Mumbai with 20 people and two godowns. Orders arrive on WhatsApp. Accounts are in Tally. Stock sits in a spreadsheet that is updated each evening. Your problem statement could be: \"Two salespeople sometimes promise the same stock.\"" },
+    { "p": "That one sentence is more useful than a long feature list. It lets you judge whether a company has understood you, or is only selling what it already has." },
+    { "h2": "Which questions to ask a software company about the work?" },
+    { "p": "Start with these four. They show whether the company understands your business and can say clearly what it will build." },
+    { "steps": [
+      "<strong>\"Can you explain our problem back to us?\"</strong> A good answer describes your day in simple words and asks about exceptions. A weak one jumps to technology.",
+      "<strong>\"What is included in the first version, and what is left out?\"</strong> Ask for a written list of screens, reports and user types. The left-out list matters as much.",
+      "<strong>\"When will we first see it working?\"</strong> Ask for dates and for regular demos. Our guide on <a href=\"/blog/how-long-does-custom-software-take\">how long custom software takes</a> explains the usual stages.",
+      "<strong>\"Who will actually do the work?\"</strong> Ask for names, and whether any part goes to another firm. Ask what happens if your main developer leaves."
+    ] },
+    { "p": "Also ask what they need from you. Someone on your side must answer questions, test each demo and collect old data. If nobody has time for that, the project will slow down." },
+    { "h2": "What should you ask about money and changes?" },
+    { "p": "Ask these before you discuss any discount. A low first figure means little if every small change is extra." },
+    { "steps": [
+      "<strong>\"What does this figure not cover?\"</strong> Check hosting, domain, SMS or WhatsApp charges, data entry, training and yearly support.",
+      "<strong>\"How do you handle changes?\"</strong> Look for a simple rule: you write the change, they give the cost and date, you approve, then work starts.",
+      "<strong>\"What must happen before each payment?\"</strong> Link payments to things you can see and test, such as a working order screen. Avoid paying mainly by calendar date."
+    ] },
+    { "flow": {
+      "label": "One change request, two ways", "title": "A new request arrives in week three",
+      "before": "Agreed on a call", "after": "Agreed in writing", "start": "You need a change", "hub": "Written scope",
+      "manual": ["Call the developer", "Debate what was said", "Wait for a figure"], "wrong": "A bill you did <em>not</em> expect",
+      "system": ["Check the scope", "Cost and date", "You approve", "Change is built"],
+      "caption": "Changes are normal. Surprises are what you can prevent."
+    } },
+    { "cta": true },
+    { "h2": "Who owns the code and the accounts?" },
+    { "p": "Do not assume that paying for software makes it yours. Indian copyright law <a href=\"https://copyright.gov.in/Copyright_Act_1957/chapter_i.html\">treats computer programmes as literary works</a>. It says <a href=\"https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html\">the author is generally the first owner</a>, with exceptions such as work an employee does for an employer. An outside software company is not your employee." },
+    { "p": "To pass ownership to you, the same law requires an <a href=\"https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html\">assignment in writing, signed by the owner or their authorised agent</a>. The assignment should name the work, the rights, the period and the territory. If it gives no period, the law treats it as five years. If it gives no territory, it is presumed to cover only India." },
+    { "p": "Rights that you do not use within a year can also lapse, unless the assignment says otherwise. Ask your lawyer to word the clause. This is general information, not legal advice." },
+    { "steps": [
+      "<strong>\"Will you assign the copyright to us in writing?\"</strong> Ask when it transfers, and which parts stay with the company, such as its reusable tools.",
+      "<strong>\"In whose name are the accounts?\"</strong> Your domain, hosting, database and code storage should be in your business's name, or handed over on a stated date."
+    ] },
+    { "p": "A company may offer you a licence to use its own product instead of ownership. That can be a fair deal. Just know which one you are buying, and what happens to your data if you stop." },
+    { "h2": "What should you ask about data and life after launch?" },
+    { "steps": [
+      "<strong>\"Where is our data, and can we take it out?\"</strong> Ask for a full export in a common format such as Excel or CSV. Ask how often backups are taken and tested.",
+      "<strong>\"Who can see our data, and how is it protected?\"</strong> Ask about separate logins, staff permissions and what happens when an employee leaves.",
+      "<strong>\"Who fixes problems after launch, and how fast?\"</strong> Ask for support hours, response time and what counts as a bug. If they offer an annual maintenance contract (AMC), ask for its exact contents."
+    ] },
+    { "p": "Data protection is your duty too. The Digital Personal Data Protection Act, 2023 says a business <a href=\"https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf\">stays responsible when another firm processes personal data for it</a>. It also allows such a firm to be used for offering goods or services only under a valid contract." },
+    { "p": "The government has described an <a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf\">eighteen month period for phased compliance</a>, announced in November 2025. So settle the data terms now, and check the current position with your lawyer." },
+    { "h2": "Which answers are warning signs?" },
+    { "p": "One weak answer is not a reason to reject a company. Several together should make you pause." },
+    { "list": [
+      "<strong>\"Everything is possible.\"</strong> Ask what they would advise against. An honest company can name something.",
+      "<strong>\"We will decide the details later.\"</strong> Small details can wait. Scope, ownership and payments cannot.",
+      "<strong>\"You will see it when it is ready.\"</strong> You should see working parts early, while changes are still easy.",
+      "<strong>\"Do not worry, we have never had a problem.\"</strong> Ask how they would restore your data tomorrow.",
+      "<strong>\"This offer ends today.\"</strong> A system you will use for years deserves a week of thought."
+    ] },
+    { "p": "Ask to speak with a past customer, and to see something similar working. Ask the customer what happened when something broke, not only whether they are happy." },
+    { "h2": "Do you need a software company at all?" },
+    { "p": "Not always. If your need is ordinary accounting, payroll or email, buy a ready product. If one person manages a small stock list in one place, a tidy spreadsheet may be enough." },
+    { "p": "Custom work makes sense when your own way of working keeps forcing people to copy, chase and correct. Our comparison of <a href=\"/blog/custom-software-vs-off-the-shelf\">custom software and off-the-shelf tools</a> helps you decide. If you do need a system built around you, see how our <a href=\"/custom-solutions\">custom software service</a> works, and ask us these same questions." },
+    { "h2": "Are you ready to sign?" },
+    { "tip": "Put all twelve questions in one email and ask for written replies. Then place the replies side by side. The differences are usually easier to see than in any sales meeting." },
+    { "quiz": {
+      "title": "Tick what is still unclear in the proposal",
+      "items": [
+        "Who will own the code, and when",
+        "What is left out of the first version",
+        "How a change is costed and approved",
+        "What we must see before each payment",
+        "How we get our data out if we leave",
+        "What support covers after launch"
+      ],
+      "results": [
+        { "min": 0, "title": "Your basics are covered.", "text": "Have your lawyer check that the written agreement matches what you were told." },
+        { "min": 1, "title": "Do not pay the advance yet.", "text": "Send the unclear points to the company and ask for answers in writing." },
+        { "min": 4, "title": "This is not ready to sign.", "text": "Ask for a proper written scope first. If you want help describing your process, <a href=\"/free-workflow-audit?from=blog-quiz-questions-to-ask-a-software-company\">start with a free workflow audit</a>." }
+      ]
+    } },
+    { "p": "A careful hour before signing can save months of argument. Know the problem, get the answers in writing, and keep ownership, data and support in the agreement." }
+  ],
+  "faqs": [
+    { "q": "How many software companies should I speak to?", "a": "Three is a practical number for most small businesses. It is enough to see real differences without spending weeks in meetings. Give all three the same problem statement." },
+    { "q": "Should I sign a non-disclosure agreement first?", "a": "If you will share customer lists, pricing methods or designs, ask for one before sharing them. A simple first discussion about your workflow usually needs no sensitive details. Ask your lawyer what your case needs." },
+    { "q": "Is a fixed price better than paying by the hour?", "a": "A fixed price suits work that can be described clearly. Paying for time suits work that will change as you learn. With either one, ask how changes are approved and how you can stop." },
+    { "q": "What if the company refuses to hand over the source code?", "a": "Ask why. They may be licensing their own product rather than building one for you. Decide before signing whether that suits you, and make sure you can still export your data." }
+  ],
+  "sources": [
+    { "title": "Copyright Act, 1957, Chapter I (definitions), Copyright Office", "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_i.html" },
+    { "title": "Copyright Act, 1957, Chapter IV (ownership and assignment), Copyright Office", "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html" },
+    { "title": "Digital Personal Data Protection Act, 2023, MeitY", "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf" },
+    { "title": "DPDP Rules, 2025 Notified, Press Information Bureau", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" }
+  ]
+}
