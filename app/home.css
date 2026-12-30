@@ -26,7 +26,7 @@
 /* The same tree stands behind the heading of pages without a picture of their own */
 .page-tree { position: absolute; top: 0; left: 0; right: 0; overflow: clip; height: 720px; z-index: 1; pointer-events: none; -webkit-mask-image: linear-gradient(#000 74%, transparent); mask-image: linear-gradient(#000 74%, transparent); }
 .page-tree .living-tree { position: absolute; inset: 0 max(-6vw, calc(50vw - 800px)) auto auto; width: min(54vw, 800px); height: 100%; }
-.page-tree:has(~ main :is(.home, .ims-hero, .pf-case-hero, .blog-article, .legal-content, .contact-grid)), .page-tree:has(~ main:is(.home, .thanks)) { display: none; }
+.page-tree:has(~ main :is(.home, .ims-hero, .pf-case-hero, .blog-article, .legal-content, .contact-grid)), .page-tree:has(~ main:is(.home, .thanks, .landing)) { display: none; }
 @media (max-width: 900px) { .page-tree { height: 560px; opacity: .34; } .page-tree .living-tree { width: 100%; right: -34%; } }
 
 .home-head { max-width: 760px; margin-bottom: clamp(2.25rem, 4vw, 3.5rem); }
