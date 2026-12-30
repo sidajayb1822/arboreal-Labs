@@ -6,7 +6,7 @@ import { useEffect } from 'react';
 const FILES: [file: string, onlyIf?: string][] = [
   ['vendor/gsap/gsap.min.js'], ['vendor/gsap/ScrollTrigger.min.js'], ['js/script.js'],
   ['js/one-system.js', '.one-system'], ['js/portfolio.js', '.pf-card, .pf-desk'],
-  ['js/blog.js', '[data-blog-filter], .blog-article'], ['js/mascot.js', 'footer, [data-sprout-lost]'], // Sprout: every page except the ad landing pages
+  ['js/blog.js', '[data-blog-filter], .blog-article'], ['js/mascot.js', 'html:not([data-ad]) footer, [data-sprout-lost]'], // Sprout: every page, except for visitors who came from an ad
 ];
 
 export function LegacyScripts() {

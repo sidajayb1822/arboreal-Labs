@@ -8,6 +8,7 @@ type Props = { path: string; title: ReactNode; subline: string; get: string[]; w
 
 export function LandingPage(p: Props) {
   return (
+    <>
     <main className="container landing">
       <Schema path={p.path} service={p.path === '/free-workflow-audit' ? 'Workflow audit' : 'Website review'} />
       <section className="landing-hero">
@@ -25,5 +26,8 @@ export function LandingPage(p: Props) {
       <ProofStrip />
       <section className="landing-contact"><h2 className="display-font">Rather just talk?</h2><ContactLinks /></section>
     </main>
+    {/* Ad visitors get this instead of the full footer (see AD in app/layout.tsx) */}
+    <div className="landing-footer ad-only" role="contentinfo"><div className="container"><p>&copy; 2026 Arboreal Labs, Mumbai</p><p><a href="/privacy-policy">Privacy</a></p><p><a href="/terms">Terms</a></p></div></div>
+    </>
   );
 }

@@ -182,7 +182,7 @@ footer { margin-top: 0; text-align: left; padding: 5rem 0 2rem; border-top: 1px 
 .wa-float { width: 54px; height: 54px; box-shadow: 0 4px 14px rgba(0, 0, 0, .28); }
 .sprout-dock { --sprout-w: 60px; }
 .wa-float { bottom: calc(max(16px, env(safe-area-inset-bottom)) + 98px); right: calc(max(16px, env(safe-area-inset-right)) + 3px); transition: transform .2s ease, opacity .2s ease, visibility .2s; }
-.landing-header ~ .landing ~ aside .wa-float, .lost ~ aside .wa-float { /* no Sprout on these, so WhatsApp takes the corner */  bottom: max(16px, env(safe-area-inset-bottom)); }
+[data-ad] .wa-float, .lost ~ aside .wa-float { /* no Sprout on these, so WhatsApp takes the corner */ bottom: max(16px, env(safe-area-inset-bottom)); }
 @media (min-width: 600px) and (max-width: 1420px) { .footer-bottom { padding-right: 72px; } } /* keeps the theme switch clear of Sprout */
 /* Speech sits beside Sprout, so the WhatsApp button above stays in view */
 .sprout-hello { position: absolute; right: calc(100% + 10px); bottom: 34px; width: max-content; }
@@ -205,6 +205,9 @@ footer { margin-top: 0; text-align: left; padding: 5rem 0 2rem; border-top: 1px 
 .err-links p { margin: 0; font-size: .95rem; color: var(--muted); }
 .landing { padding-top: 3rem; }
 .page-tree ~ .landing { padding-top: clamp(7rem, 12vw, 9.5rem); } /* landing page shown inside the main site, below the fixed menu */
+/* Free-review pages for ad visitors: logo only, no menu, Sprout, opening screen or full footer (see AD in app/layout.tsx) */
+[data-ad] nav .nav-links, [data-ad] nav .hamburger-btn, [data-ad] footer, [data-ad] .loader, [data-ad] .sprout-dock { display: none !important; }
+html:not([data-ad]) .ad-only { display: none; }
 .landing-lists .glass-panel { background: none; border: 0; border-top: 1px solid var(--hair); border-radius: 0; padding: 1.75rem 0; }
 .landing-lists { gap: 2.5rem; }
 
